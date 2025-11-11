@@ -1,0 +1,2 @@
+# atalho_wallpaper_postos_cross
+Cross_Sell
